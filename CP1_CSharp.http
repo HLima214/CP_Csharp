@@ -1,0 +1,6 @@
+@CP1_CSharp_HostAddress = http://localhost:5261
+
+GET {{CP1_CSharp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

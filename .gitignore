@@ -1,0 +1,6 @@
+﻿# Pastas e arquivos de build e cache do Visual Studio/C#
+[bB]in/
+[oO]bj/
+.vs/
+*.user
+*.suo
